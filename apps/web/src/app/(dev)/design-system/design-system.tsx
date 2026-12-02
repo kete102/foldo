@@ -15,6 +15,7 @@ import {
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { FeedbackPreview } from "./preview/feedback-preview";
 import { FormControlsPreview } from "./preview/form-controls-preview";
+import { NavigationMenuPreview } from "./preview/navigation-preview-menu";
 import { OverlaysPreview } from "./preview/overlays-preview";
 import { SelectionControlsPreview } from "./preview/selection-controls-preview";
 import { SurfacesPreview } from "./preview/surfaces-preview";
@@ -41,6 +42,7 @@ const navigation = [
 			{ id: "surfaces", label: "Surfaces" },
 			{ id: "overlays", label: "Overlays" },
 			{ id: "feedback", label: "Feedback" },
+			{ id: "navigation", label: "Navigation" },
 		],
 	},
 ];
@@ -706,6 +708,10 @@ export function DesignSystem() {
 							description="Components for communicating progress, loading states and operation results."
 						>
 							<FeedbackPreview />
+						</Section>
+
+						<Section id="navigation" title="Navigation" description="Components for navigation.">
+							<NavigationMenuPreview />
 						</Section>
 
 						{/* Footer */}
