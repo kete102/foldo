@@ -18,6 +18,8 @@
 	"dependencies": {
 		"@foldo/design-system": "workspace:*",
 		"@foldo/ui": "workspace:*",
+		"@tanstack/react-router": "^1.170.46",
+		"@tanstack/react-start": "^1.170.0",
 		"class-variance-authority": "^0.7.1",
 		"lucide-react": "^1.81.0",
 		"next": "16.4.6",
@@ -33,9 +35,11 @@
 		"@types/node": "^20",
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
+		"@vitejs/plugin-react": "^6.3.0",
 		"@vitest/coverage-v8": "^5.1.2",
 		"tailwindcss": "4.3.3",
 		"typescript": "^5",
+		"vite": "^8.4.0",
 		"vitest": "^5.1.2"
 	},
 	"packageManager": "pnpm@12.23.0"
