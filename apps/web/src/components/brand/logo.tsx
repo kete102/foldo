@@ -1,43 +1,47 @@
 import { cn } from "@foldo/ui/lib/utils";
-import Image from "next/image";
-import Link from "next/link";
 
 type LogoProps = {
-	className?: string;
-	variant?: "full" | "symbol";
-	href?: string;
+  className?: string;
+  variant?: "full" | "symbol";
+  href?: string;
 };
 
 function Logo({ className, variant = "full", href = "/" }: LogoProps) {
-	return (
-		<Link
-			href={href}
-			aria-label="Foldo — Home"
-			className={cn("inline-flex shrink-0 items-center", className)}
-		>
-			{variant === "full" ? (
-				<>
-					<Image
-						src="/brand/logo.svg"
-						alt=""
-						width={104}
-						height={32}
-						className="h-8 w-auto dark:hidden"
-					/>
+  return (
+    <a
+      href={href}
+      aria-label="Foldo — Home"
+      className={cn("inline-flex shrink-0 items-center", className)}
+    >
+      {variant === "full" ? (
+        <>
+          <img
+            width={104}
+            height={32}
+            alt=""
+            src="/brand/logo.svg"
+            className="h-8 w-auto dark:hidden"
+          />
 
-					<Image
-						src="/brand/logo-dark.svg"
-						alt=""
-						width={104}
-						height={32}
-						className="hidden h-8 w-auto dark:block"
-					/>
-				</>
-			) : (
-				<Image src="/brand/symbol.svg" alt="" width={32} height={32} className="size-8" />
-			)}
-		</Link>
-	);
+          <img
+            width={104}
+            height={32}
+            alt=""
+            src="/brand/logo-dark.svg"
+            className="hidden h-8 w-auto dark:block"
+          />
+        </>
+      ) : (
+        <img
+          width={32}
+          height={32}
+          alt=""
+          src="/brand/isotype.svg"
+          className="size-8"
+        />
+      )}
+    </a>
+  );
 }
 
 export { Logo };
