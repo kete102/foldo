@@ -31,10 +31,7 @@ function Example({ title, children }: { title: string; children: ReactNode }) {
 const files = ["Contract.pdf", "Invoice.pdf", "Report.pdf"];
 
 export function SelectionControlsPreview() {
-  const [selectedFiles, setSelectedFiles] = useState<string[]>([
-    "Contract.pdf",
-    "Report.pdf",
-  ]);
+  const [selectedFiles, setSelectedFiles] = useState<string[]>(["Contract.pdf", "Report.pdf"]);
 
   const [compression, setCompression] = useState("recommended");
 
@@ -47,9 +44,7 @@ export function SelectionControlsPreview() {
 
   function toggleFile(file: string, checked: boolean) {
     setSelectedFiles((current) =>
-      checked
-        ? [...new Set([...current, file])]
-        : current.filter((item) => item !== file),
+      checked ? [...new Set([...current, file])] : current.filter((item) => item !== file),
     );
   }
 
@@ -98,9 +93,7 @@ export function SelectionControlsPreview() {
             <Checkbox
               id="select-all-files"
               checked={partiallySelected ? "indeterminate" : allSelected}
-              onCheckedChange={(checked) =>
-                setSelectedFiles(checked === true ? files : [])
-              }
+              onCheckedChange={(checked) => setSelectedFiles(checked === true ? files : [])}
             />
 
             <Label htmlFor="select-all-files" className="cursor-pointer">
@@ -117,9 +110,7 @@ export function SelectionControlsPreview() {
               <Checkbox
                 id={`file-${index}`}
                 checked={selectedFiles.includes(file)}
-                onCheckedChange={(checked) =>
-                  toggleFile(file, checked === true)
-                }
+                onCheckedChange={(checked) => toggleFile(file, checked === true)}
               />
 
               <FileText className="size-5 text-muted-foreground" />
@@ -171,10 +162,7 @@ export function SelectionControlsPreview() {
                 />
 
                 <div className="space-y-1">
-                  <Label
-                    htmlFor={`compression-${option.value}`}
-                    className="cursor-pointer"
-                  >
+                  <Label htmlFor={`compression-${option.value}`} className="cursor-pointer">
                     {option.title}
                   </Label>
 
@@ -249,10 +237,7 @@ export function SelectionControlsPreview() {
               size: "sm" as const,
             },
           ].map((item) => (
-            <div
-              key={item.id}
-              className="flex min-h-14 items-center justify-between gap-4"
-            >
+            <div key={item.id} className="flex min-h-14 items-center justify-between gap-4">
               <Label htmlFor={`switch-${item.id}`}>{item.label}</Label>
 
               <Switch
@@ -271,10 +256,7 @@ export function SelectionControlsPreview() {
           <div className="space-y-1">
             <Label htmlFor="auto-download">Automatic download</Label>
 
-            <p
-              id="auto-download-description"
-              className="text-body-sm text-muted-foreground"
-            >
+            <p id="auto-download-description" className="text-body-sm text-muted-foreground">
               Download your files automatically when processing is complete.
             </p>
           </div>
@@ -302,10 +284,7 @@ export function SelectionControlsPreview() {
               <Label htmlFor={`select-${item.id}`}>{item.label}</Label>
 
               <Select defaultValue={item.value} disabled={item.disabled}>
-                <SelectTrigger
-                  id={`select-${item.id}`}
-                  aria-invalid={item.invalid}
-                >
+                <SelectTrigger id={`select-${item.id}`} aria-invalid={item.invalid}>
                   <SelectValue placeholder="Choose a format" />
                 </SelectTrigger>
 
@@ -392,24 +371,16 @@ export function SelectionControlsPreview() {
           <div className="space-y-3">
             <Label id="settings-quality-label">Compression level</Label>
 
-            <RadioGroup
-              aria-labelledby="settings-quality-label"
-              defaultValue="recommended"
-            >
+            <RadioGroup aria-labelledby="settings-quality-label" defaultValue="recommended">
               {[
                 { value: "low", label: "Low compression" },
                 { value: "recommended", label: "Recommended" },
                 { value: "high", label: "High compression" },
               ].map((option) => (
                 <div key={option.value} className="flex items-center gap-3">
-                  <RadioGroupItem
-                    id={`settings-${option.value}`}
-                    value={option.value}
-                  />
+                  <RadioGroupItem id={`settings-${option.value}`} value={option.value} />
 
-                  <Label htmlFor={`settings-${option.value}`}>
-                    {option.label}
-                  </Label>
+                  <Label htmlFor={`settings-${option.value}`}>{option.label}</Label>
                 </div>
               ))}
             </RadioGroup>
@@ -433,9 +404,7 @@ export function SelectionControlsPreview() {
             <div className="space-y-1">
               <Label htmlFor="settings-download">Automatic download</Label>
 
-              <p className="text-body-sm text-muted-foreground">
-                Download files after processing.
-              </p>
+              <p className="text-body-sm text-muted-foreground">Download files after processing.</p>
             </div>
 
             <Switch id="settings-download" defaultChecked />

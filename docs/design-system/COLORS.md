@@ -221,7 +221,7 @@ Ensure `globals.css` is imported by the root layout. In `apps/web/app/globals.cs
 }
 ```
 
-Tailwind should already be configured through `@tailwindcss/postcss` in the Next.js app. Do not duplicate Tailwind imports in the shared package. If shared React components are added later, register their source path with `@source` if automatic discovery does not include them.
+Tailwind is configured through `@tailwindcss/vite` in the TanStack Start app. Do not duplicate Tailwind imports in the shared package. If shared React components are added later, register their source path with `@source` if automatic discovery does not include them.
 
 ### Usage
 

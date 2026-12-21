@@ -32,13 +32,7 @@ function Logo({ className, variant = "full", href = "/" }: LogoProps) {
           />
         </>
       ) : (
-        <img
-          width={32}
-          height={32}
-          alt=""
-          src="/brand/isotype.svg"
-          className="size-8"
-        />
+        <img width={32} height={32} alt="" src="/brand/isotype.svg" className="size-8" />
       )}
     </a>
   );

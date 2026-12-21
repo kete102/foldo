@@ -1,13 +1,8 @@
-import {
-  createRootRoute,
-  HeadContent,
-  Outlet,
-  Scripts,
-} from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
 
 import "../fonts/satoshi.css";
-import iconURl from "./icon.svg";
 import { Providers } from "@/components/providers";
+import iconURl from "./icon.svg";
 
 import "./global.css";
 

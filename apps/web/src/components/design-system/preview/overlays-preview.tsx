@@ -29,11 +29,7 @@ import {
 import { Input } from "@foldo/ui/components/input";
 import { Label } from "@foldo/ui/components/label";
 import { Separator } from "@foldo/ui/components/separator";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipTrigger,
-} from "@foldo/ui/components/tooltip";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@foldo/ui/components/tooltip";
 import {
   CopyIcon,
   DownloadIcon,
@@ -115,8 +111,7 @@ export function OverlaysPreview() {
             </DialogHeader>
 
             <p className="text-body-sm">
-              This example demonstrates the default dialog surface, spacing and
-              animation.
+              This example demonstrates the default dialog surface, spacing and animation.
             </p>
 
             <DialogFooter>
@@ -224,8 +219,7 @@ export function OverlaysPreview() {
                   <h4 className="text-body font-medium">{section.title}</h4>
 
                   <p className="text-body-sm text-muted-foreground">
-                    Document properties and additional information about your
-                    file.
+                    Document properties and additional information about your file.
                   </p>
 
                   <Separator />
@@ -252,9 +246,7 @@ export function OverlaysPreview() {
             <DialogHeader>
               <DialogTitle>Processing complete</DialogTitle>
 
-              <DialogDescription>
-                Your document is ready to download.
-              </DialogDescription>
+              <DialogDescription>Your document is ready to download.</DialogDescription>
             </DialogHeader>
 
             <DialogFooter>
@@ -303,9 +295,7 @@ export function OverlaysPreview() {
         </div>
 
         <output className="text-caption text-muted-foreground">
-          {lastAction
-            ? `Last action: ${lastAction}`
-            : "Hover or focus a toolbar button."}
+          {lastAction ? `Last action: ${lastAction}` : "Hover or focus a toolbar button."}
         </output>
       </Example>
 
@@ -315,9 +305,7 @@ export function OverlaysPreview() {
             <Button variant="outline">Hover me</Button>
           </TooltipTrigger>
 
-          <TooltipContent showArrow={false}>
-            A minimal contextual tooltip
-          </TooltipContent>
+          <TooltipContent showArrow={false}>A minimal contextual tooltip</TooltipContent>
         </Tooltip>
       </Example>
 
@@ -332,9 +320,7 @@ export function OverlaysPreview() {
           <div className="min-w-0 flex-1 space-y-1">
             <p className="truncate text-body-sm font-medium">{documentName}</p>
 
-            <p className="text-caption text-muted-foreground">
-              2.4 MB · 12 pages
-            </p>
+            <p className="text-caption text-muted-foreground">2.4 MB · 12 pages</p>
           </div>
 
           <DropdownMenu>
@@ -348,9 +334,7 @@ export function OverlaysPreview() {
               <DropdownMenuLabel>Document actions</DropdownMenuLabel>
 
               <DropdownMenuGroup>
-                <DropdownMenuItem
-                  onSelect={() => setLastAction("Open document")}
-                >
+                <DropdownMenuItem onSelect={() => setLastAction("Open document")}>
                   <ExternalLinkIcon />
                   Open document
                 </DropdownMenuItem>
@@ -397,10 +381,7 @@ export function OverlaysPreview() {
 
               <DropdownMenuSeparator />
 
-              <DropdownMenuItem
-                variant="destructive"
-                onSelect={() => setLastAction("Delete")}
-              >
+              <DropdownMenuItem variant="destructive" onSelect={() => setLastAction("Delete")}>
                 <Trash2Icon />
                 Delete
               </DropdownMenuItem>
@@ -465,28 +446,17 @@ export function OverlaysPreview() {
           <DropdownMenuContent className="w-52">
             <DropdownMenuLabel>Layout</DropdownMenuLabel>
 
-            <DropdownMenuRadioGroup
-              value={pageLayout}
-              onValueChange={setPageLayout}
-            >
-              <DropdownMenuRadioItem value="single">
-                Single page
-              </DropdownMenuRadioItem>
+            <DropdownMenuRadioGroup value={pageLayout} onValueChange={setPageLayout}>
+              <DropdownMenuRadioItem value="single">Single page</DropdownMenuRadioItem>
 
-              <DropdownMenuRadioItem value="double">
-                Double page
-              </DropdownMenuRadioItem>
+              <DropdownMenuRadioItem value="double">Double page</DropdownMenuRadioItem>
 
-              <DropdownMenuRadioItem value="continuous">
-                Continuous
-              </DropdownMenuRadioItem>
+              <DropdownMenuRadioItem value="continuous">Continuous</DropdownMenuRadioItem>
             </DropdownMenuRadioGroup>
           </DropdownMenuContent>
         </DropdownMenu>
 
-        <p className="text-caption text-muted-foreground">
-          Current layout: {pageLayout}
-        </p>
+        <p className="text-caption text-muted-foreground">Current layout: {pageLayout}</p>
       </Example>
 
       <Example title="Keyboard shortcut labels">
@@ -532,9 +502,7 @@ export function OverlaysPreview() {
             <DialogHeader className="pr-10">
               <DialogTitle>Document settings</DialogTitle>
 
-              <DialogDescription>
-                Verify floating surfaces inside a dialog.
-              </DialogDescription>
+              <DialogDescription>Verify floating surfaces inside a dialog.</DialogDescription>
             </DialogHeader>
 
             <div className="flex flex-wrap items-center gap-3">
@@ -548,9 +516,7 @@ export function OverlaysPreview() {
                     Export
                   </DropdownMenuItem>
 
-                  <DropdownMenuItem onSelect={() => setLastAction("Print")}>
-                    Print
-                  </DropdownMenuItem>
+                  <DropdownMenuItem onSelect={() => setLastAction("Print")}>Print</DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
 

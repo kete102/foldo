@@ -4,11 +4,7 @@ import { Progress } from "@foldo/ui/components/progress";
 import { Skeleton } from "@foldo/ui/components/skeleton";
 import { toast } from "@foldo/ui/components/sonner";
 import { Spinner } from "@foldo/ui/components/spinner";
-import {
-  CheckCircleIcon,
-  FileTextIcon,
-  MoreHorizontalIcon,
-} from "lucide-react";
+import { CheckCircleIcon, FileTextIcon, MoreHorizontalIcon } from "lucide-react";
 import { type ReactNode, useEffect, useState } from "react";
 
 function Example({ title, children }: { title: string; children: ReactNode }) {
@@ -77,11 +73,7 @@ export function FeedbackPreview() {
                 <span className="text-muted-foreground">65%</span>
               </div>
 
-              <Progress
-                size={size}
-                value={65}
-                aria-label={`${size} progress`}
-              />
+              <Progress size={size} value={65} aria-label={`${size} progress`} />
             </div>
           ))}
         </div>
@@ -103,11 +95,7 @@ export function FeedbackPreview() {
                 <span className="tabular-nums">{value}%</span>
               </div>
 
-              <Progress
-                variant={variant}
-                value={value}
-                aria-label={`${variant} progress`}
-              />
+              <Progress variant={variant} value={value} aria-label={`${variant} progress`} />
             </div>
           ))}
         </div>
@@ -133,9 +121,7 @@ export function FeedbackPreview() {
               </div>
 
               <div className="min-w-0 flex-1 space-y-1">
-                <p className="truncate text-body-sm font-medium">
-                  Annual report.pdf
-                </p>
+                <p className="truncate text-body-sm font-medium">Annual report.pdf</p>
 
                 <p className="text-caption text-muted-foreground">
                   {processing
@@ -149,9 +135,7 @@ export function FeedbackPreview() {
               {progress === 100 ? (
                 <CheckCircleIcon className="size-5 text-success" />
               ) : (
-                <span className="text-body-sm font-medium tabular-nums">
-                  {progress}%
-                </span>
+                <span className="text-body-sm font-medium tabular-nums">{progress}%</span>
               )}
             </div>
 
@@ -225,11 +209,7 @@ export function FeedbackPreview() {
       </Example>
 
       <Example title="Card skeleton">
-        <Card
-          className="max-w-sm"
-          aria-busy="true"
-          aria-label="Loading document"
-        >
+        <Card className="max-w-sm" aria-busy="true" aria-label="Loading document">
           <CardHeader>
             <Skeleton className="h-6 w-40" />
             <Skeleton className="h-4 w-56 max-w-full" />
@@ -261,10 +241,7 @@ export function FeedbackPreview() {
           </Button>
         </div>
 
-        <div
-          className="max-w-lg divide-y divide-border"
-          aria-busy={showSkeleton}
-        >
+        <div className="max-w-lg divide-y divide-border" aria-busy={showSkeleton}>
           {files.map((file) => (
             <div key={file.name} className="flex items-center gap-3 py-4">
               {showSkeleton ? (
@@ -285,13 +262,9 @@ export function FeedbackPreview() {
                   </div>
 
                   <div className="min-w-0 flex-1 space-y-1">
-                    <p className="truncate text-body-sm font-medium">
-                      {file.name}
-                    </p>
+                    <p className="truncate text-body-sm font-medium">{file.name}</p>
 
-                    <p className="text-caption text-muted-foreground">
-                      {file.size} · PDF document
-                    </p>
+                    <p className="text-caption text-muted-foreground">{file.size} · PDF document</p>
                   </div>
 
                   <Button

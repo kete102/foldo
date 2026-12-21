@@ -41,11 +41,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="input-readonly">Read only</Label>
-            <Input
-              id="input-readonly"
-              defaultValue="Read only value"
-              readOnly
-            />
+            <Input id="input-readonly" defaultValue="Read only value" readOnly />
           </div>
 
           <div className="space-y-2">
@@ -58,10 +54,7 @@ export function FormControlsPreview() {
               aria-describedby="input-invalid-error"
             />
 
-            <p
-              id="input-invalid-error"
-              className="text-body-sm text-destructive"
-            >
+            <p id="input-invalid-error" className="text-body-sm text-destructive">
               Please enter a valid email address.
             </p>
           </div>
@@ -76,10 +69,7 @@ export function FormControlsPreview() {
               aria-describedby="input-description-help"
             />
 
-            <p
-              id="input-description-help"
-              className="text-body-sm text-muted-foreground"
-            >
+            <p id="input-description-help" className="text-body-sm text-muted-foreground">
               We'll only use this for account updates.
             </p>
           </div>
@@ -104,11 +94,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="input-large">Large — 48px</Label>
-            <Input
-              id="input-large"
-              className="h-control-lg"
-              placeholder="Large input"
-            />
+            <Input id="input-large" className="h-control-lg" placeholder="Large input" />
           </div>
         </div>
       </Example>
@@ -122,11 +108,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="type-password">Password</Label>
-            <Input
-              id="type-password"
-              type="password"
-              placeholder="Enter your password"
-            />
+            <Input id="type-password" type="password" placeholder="Enter your password" />
           </div>
 
           <div className="space-y-2">
@@ -136,11 +118,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="type-search">Search</Label>
-            <Input
-              id="type-search"
-              type="search"
-              placeholder="Search documents..."
-            />
+            <Input id="type-search" type="search" placeholder="Search documents..." />
           </div>
 
           <div className="space-y-2">
@@ -150,12 +128,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="type-file">File</Label>
-            <Input
-              id="type-file"
-              type="file"
-              accept=".pdf"
-              className="py-1.5"
-            />
+            <Input id="type-file" type="file" accept=".pdf" className="py-1.5" />
           </div>
         </div>
       </Example>
@@ -169,19 +142,12 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="textarea-filled">Filled</Label>
-            <Textarea
-              id="textarea-filled"
-              defaultValue="Your documents, simplified."
-            />
+            <Textarea id="textarea-filled" defaultValue="Your documents, simplified." />
           </div>
 
           <div className="space-y-2">
             <Label htmlFor="textarea-disabled">Disabled</Label>
-            <Textarea
-              id="textarea-disabled"
-              placeholder="Unavailable"
-              disabled
-            />
+            <Textarea id="textarea-disabled" placeholder="Unavailable" disabled />
           </div>
 
           <div className="space-y-2">
@@ -214,10 +180,7 @@ export function FormControlsPreview() {
           />
 
           <div className="flex items-center justify-between gap-4">
-            <p
-              id="message-description"
-              className="text-body-sm text-muted-foreground"
-            >
+            <p id="message-description" className="text-body-sm text-muted-foreground">
               Keep your message short and clear.
             </p>
 
@@ -240,9 +203,7 @@ export function FormControlsPreview() {
         >
           <div className="space-y-1">
             <h4 className="text-h3">Personal information</h4>
-            <p className="text-body-sm text-muted-foreground">
-              Update your personal details.
-            </p>
+            <p className="text-body-sm text-muted-foreground">Update your personal details.</p>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
@@ -283,11 +244,7 @@ export function FormControlsPreview() {
 
           <div className="space-y-2">
             <Label htmlFor="form-bio">About you</Label>
-            <Textarea
-              id="form-bio"
-              name="bio"
-              placeholder="Tell us a little about yourself..."
-            />
+            <Textarea id="form-bio" name="bio" placeholder="Tell us a little about yourself..." />
           </div>
 
           <div className="flex justify-end gap-3">
@@ -299,9 +256,7 @@ export function FormControlsPreview() {
           </div>
 
           <output className="text-body-sm text-muted-foreground">
-            {submitted
-              ? "Form submitted successfully. This is a local demo."
-              : ""}
+            {submitted ? "Form submitted successfully. This is a local demo." : ""}
           </output>
         </form>
       </Example>

@@ -145,7 +145,7 @@ Existing package: `@foldo/design-system`. Update `packages/design-system/src/ind
 @import "./theme.css";
 ```
 
-The existing `apps/web/src/app/globals.css` imports Tailwind and `@foldo/design-system/styles.css`. Keep that setup. No new Tailwind config is required.
+The existing `apps/web/src/routes/global.css` imports Tailwind and `@foldo/design-system/styles.css`. Keep that setup. No new Tailwind config is required.
 
 Example:
 
@@ -158,7 +158,7 @@ Example:
 ## Implementation checklist
 
 -   [ ] Add CSS files and update index.css.
--   [ ] Verify utilities in the Next.js production build.
+-   [ ] Verify utilities in the TanStack Start production build.
 -   [ ] Check keyboard focus, touch targets, responsive layouts and reduced motion.
 -   [ ] Validate shadows and component states in both themes.
 -   [ ] Integrate shadcn/ui without overwriting Foldo tokens.

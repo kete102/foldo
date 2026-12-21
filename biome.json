@@ -9,13 +9,15 @@
 		"ignoreUnknown": true,
 		"includes": [
 			"**",
-			"!**/.next",
 			"!**/.turbo",
+			"!**/.atl",
+			"!**/.codegraph",
+			"!**/.output",
+			"!**/routeTree.gen.ts",
 			"!**/dist",
 			"!**/build",
 			"!**/coverage",
-			"!**/node_modules",
-			"!**/next-env.d.ts"
+			"!**/node_modules"
 		]
 	},
 	"formatter": {
@@ -25,6 +27,15 @@
 		"lineWidth": 100,
 		"lineEnding": "lf"
 	},
+	"overrides": [
+		{
+			"includes": ["apps/web/src/**/*.ts", "apps/web/src/**/*.tsx", "apps/web/src/**/*.css"],
+			"formatter": {
+				"indentStyle": "space",
+				"indentWidth": 2
+			}
+		}
+	],
 	"css": {
 		"parser": {
 			"tailwindDirectives": true
@@ -43,7 +54,6 @@
 			"recommended": true
 		},
 		"domains": {
-			"next": "recommended",
 			"react": "recommended"
 		}
 	},

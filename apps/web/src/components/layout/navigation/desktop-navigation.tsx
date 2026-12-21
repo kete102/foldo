@@ -2,10 +2,7 @@ import { mainNavigation } from "@/config/navigation";
 
 function DesktopNavigation() {
   return (
-    <nav
-      aria-label="Main navigation"
-      className="hidden items-center gap-8 md:flex"
-    >
+    <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
       {mainNavigation.map((item) => (
         <a
           key={item.href}

@@ -41,9 +41,7 @@ export function NavigationMenuPreview() {
                     <NavigationMenuLink href={item.href}>
                       <span className="font-medium">{item.title}</span>
 
-                      <span className="text-sm text-muted-foreground">
-                        {item.description}
-                      </span>
+                      <span className="text-sm text-muted-foreground">{item.description}</span>
                     </NavigationMenuLink>
                   </li>
                 ))}
@@ -52,10 +50,7 @@ export function NavigationMenuPreview() {
           </NavigationMenuItem>
 
           <NavigationMenuItem>
-            <NavigationMenuLink
-              href="#documentation"
-              className={navigationMenuTriggerStyle()}
-            >
+            <NavigationMenuLink href="#documentation" className={navigationMenuTriggerStyle()}>
               Documentation
             </NavigationMenuLink>
           </NavigationMenuItem>

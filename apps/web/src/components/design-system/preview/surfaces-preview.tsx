@@ -47,15 +47,11 @@ export function SurfacesPreview() {
           <CardHeader>
             <CardTitle>Your documents</CardTitle>
 
-            <CardDescription>
-              Manage and organize your recent files.
-            </CardDescription>
+            <CardDescription>Manage and organize your recent files.</CardDescription>
           </CardHeader>
 
           <CardContent>
-            <p className="text-body-sm">
-              You currently have 12 documents in your workspace.
-            </p>
+            <p className="text-body-sm">You currently have 12 documents in your workspace.</p>
           </CardContent>
 
           <CardFooter>
@@ -85,13 +81,9 @@ export function SurfacesPreview() {
               </div>
 
               <div className="min-w-0 space-y-1">
-                <p className="truncate text-body-sm font-medium">
-                  Annual report.pdf
-                </p>
+                <p className="truncate text-body-sm font-medium">Annual report.pdf</p>
 
-                <p className="text-caption text-muted-foreground">
-                  2.4 MB · 12 pages
-                </p>
+                <p className="text-caption text-muted-foreground">2.4 MB · 12 pages</p>
               </div>
             </div>
           </CardContent>
@@ -195,20 +187,12 @@ export function SurfacesPreview() {
                 <FileTextIcon className="size-5 shrink-0 text-muted-foreground" />
 
                 <div className="min-w-0 flex-1 space-y-1">
-                  <p className="truncate text-body-sm font-medium">
-                    {file.name}
-                  </p>
+                  <p className="truncate text-body-sm font-medium">{file.name}</p>
 
-                  <p className="text-caption text-muted-foreground">
-                    {file.size}
-                  </p>
+                  <p className="text-caption text-muted-foreground">{file.size}</p>
                 </div>
 
-                <Badge
-                  variant={
-                    file.variant as "success" | "warning" | "destructive"
-                  }
-                >
+                <Badge variant={file.variant as "success" | "warning" | "destructive"}>
                   {file.status}
                 </Badge>
               </div>
@@ -224,9 +208,7 @@ export function SurfacesPreview() {
           <div className="space-y-1">
             <h4 className="text-body font-medium">Account</h4>
 
-            <p className="text-body-sm text-muted-foreground">
-              Manage your personal information.
-            </p>
+            <p className="text-body-sm text-muted-foreground">Manage your personal information.</p>
           </div>
 
           <Separator />
@@ -234,9 +216,7 @@ export function SurfacesPreview() {
           <div className="space-y-1">
             <h4 className="text-body font-medium">Preferences</h4>
 
-            <p className="text-body-sm text-muted-foreground">
-              Customize your Foldo experience.
-            </p>
+            <p className="text-body-sm text-muted-foreground">Customize your Foldo experience.</p>
           </div>
 
           <Separator />
@@ -244,9 +224,7 @@ export function SurfacesPreview() {
           <div className="space-y-1">
             <h4 className="text-body font-medium">Privacy</h4>
 
-            <p className="text-body-sm text-muted-foreground">
-              Control how your data is managed.
-            </p>
+            <p className="text-body-sm text-muted-foreground">Control how your data is managed.</p>
           </div>
         </div>
       </Example>
@@ -275,11 +253,7 @@ export function SurfacesPreview() {
 
           <Separator orientation="vertical" className="mx-2 h-6" />
 
-          <Button
-            variant="ghost"
-            size="icon-sm"
-            aria-label="Rotate counterclockwise"
-          >
+          <Button variant="ghost" size="icon-sm" aria-label="Rotate counterclockwise">
             <RotateCcwIcon />
           </Button>
 
@@ -296,9 +270,7 @@ export function SurfacesPreview() {
           <CardHeader>
             <CardTitle>Foldo Pro</CardTitle>
 
-            <CardDescription>
-              More possibilities for your everyday workflow.
-            </CardDescription>
+            <CardDescription>More possibilities for your everyday workflow.</CardDescription>
 
             <CardAction>
               <Badge variant="brand">Annual</Badge>
@@ -312,9 +284,7 @@ export function SurfacesPreview() {
               <span className="text-body-sm text-muted-foreground">/month</span>
             </div>
 
-            <p className="text-body-sm text-muted-foreground">
-              €39.99 billed annually.
-            </p>
+            <p className="text-body-sm text-muted-foreground">€39.99 billed annually.</p>
 
             <Separator />
 

@@ -114,14 +114,7 @@ const durations = [
   { name: "Deliberate", token: "--duration-deliberate", value: "500ms" },
 ];
 
-const buttonVariants = [
-  "default",
-  "secondary",
-  "outline",
-  "ghost",
-  "destructive",
-  "link",
-] as const;
+const buttonVariants = ["default", "secondary", "outline", "ghost", "destructive", "link"] as const;
 
 const buttonSizes = ["sm", "default", "lg", "xl"] as const;
 
@@ -137,10 +130,7 @@ function Section({
   children: ReactNode;
 }) {
   return (
-    <section
-      id={id}
-      className="scroll-mt-28 space-y-6 border-b border-border pb-16"
-    >
+    <section id={id} className="scroll-mt-28 space-y-6 border-b border-border pb-16">
       <div className="space-y-2">
         <h2 className="text-h2">{title}</h2>
         <p className="text-body text-muted-foreground">{description}</p>
@@ -165,11 +155,7 @@ function Preview({
       <div className="border-b border-border px-6 py-4">
         <h3 className="text-body font-semibold">{title}</h3>
 
-        {description && (
-          <p className="mt-1 text-body-sm text-muted-foreground">
-            {description}
-          </p>
-        )}
+        {description && <p className="mt-1 text-body-sm text-muted-foreground">{description}</p>}
       </div>
 
       <div className="p-6">{children}</div>
@@ -238,9 +224,7 @@ export function DesignSystem() {
             </div>
 
             <div className="flex items-center gap-4">
-              <span className="hidden text-caption text-muted-foreground sm:block">
-                v0.1.0
-              </span>
+              <span className="hidden text-caption text-muted-foreground sm:block">v0.1.0</span>
 
               <Button
                 variant="outline"
@@ -297,8 +281,8 @@ export function DesignSystem() {
               <h1 className="text-h1 md:text-display">Thoughtful by design.</h1>
 
               <p className="max-w-reading text-body-lg text-muted-foreground">
-                The visual language, foundations and reusable components that
-                make Foldo feel consistent, approachable and carefully crafted.
+                The visual language, foundations and reusable components that make Foldo feel
+                consistent, approachable and carefully crafted.
               </p>
 
               <div className="grid gap-4 sm:grid-cols-3">
@@ -316,14 +300,9 @@ export function DesignSystem() {
                     description: "Subtle and purposeful interactions.",
                   },
                 ].map((item) => (
-                  <div
-                    key={item.title}
-                    className="space-y-2 rounded-xl border border-border p-6"
-                  >
+                  <div key={item.title} className="space-y-2 rounded-xl border border-border p-6">
                     <h2 className="text-h4">{item.title}</h2>
-                    <p className="text-body-sm text-muted-foreground">
-                      {item.description}
-                    </p>
+                    <p className="text-body-sm text-muted-foreground">{item.description}</p>
                   </div>
                 ))}
               </div>
@@ -359,9 +338,7 @@ export function DesignSystem() {
                 <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 xl:grid-cols-4">
                   {semanticColors.map((color) => (
                     <div key={color.name} className="space-y-2">
-                      <div
-                        className={`h-20 rounded-lg border border-border ${color.className}`}
-                      />
+                      <div className={`h-20 rounded-lg border border-border ${color.className}`} />
                       <p className="text-body-sm font-medium">{color.name}</p>
                       <TokenLabel>{color.className}</TokenLabel>
                     </div>
@@ -377,17 +354,11 @@ export function DesignSystem() {
             >
               <Preview title="Type specimen">
                 <div className="space-y-4">
-                  <p className="text-7xl font-bold tracking-tight sm:text-8xl">
-                    Aa Bb Cc
-                  </p>
+                  <p className="text-7xl font-bold tracking-tight sm:text-8xl">Aa Bb Cc</p>
 
-                  <p className="break-all text-body-lg">
-                    ABCDEFGHIJKLMNOPQRSTUVWXYZ
-                  </p>
+                  <p className="break-all text-body-lg">ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
 
-                  <p className="break-all text-body-lg">
-                    abcdefghijklmnopqrstuvwxyz
-                  </p>
+                  <p className="break-all text-body-lg">abcdefghijklmnopqrstuvwxyz</p>
 
                   <p className="text-body-lg">0123456789 &amp;!?@#</p>
                 </div>
@@ -410,9 +381,7 @@ export function DesignSystem() {
                         </div>
                       </div>
 
-                      <p className={type.className}>
-                        Your documents. Simply better.
-                      </p>
+                      <p className={type.className}>Your documents. Simply better.</p>
                     </div>
                   ))}
                 </div>
@@ -466,10 +435,7 @@ export function DesignSystem() {
               <Preview title="Radius scale">
                 <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
                   {radii.map((radius) => (
-                    <div
-                      key={radius.name}
-                      className="flex flex-col items-center gap-3"
-                    >
+                    <div key={radius.name} className="flex flex-col items-center gap-3">
                       <div
                         className={`size-20 border border-primary/30 bg-primary/10 ${radius.className}`}
                       />
@@ -496,9 +462,7 @@ export function DesignSystem() {
                       <div
                         className={`flex h-28 items-center justify-center rounded-xl border border-border bg-card ${shadow.className}`}
                       >
-                        <p className="text-body-sm font-medium">
-                          {shadow.name}
-                        </p>
+                        <p className="text-body-sm font-medium">{shadow.name}</p>
                       </div>
 
                       <TokenLabel>{shadow.className}</TokenLabel>
@@ -531,9 +495,7 @@ export function DesignSystem() {
                   {durations.map((duration) => (
                     <div key={duration.name} className="space-y-2">
                       <div className="flex justify-between">
-                        <p className="text-body-sm font-medium">
-                          {duration.name}
-                        </p>
+                        <p className="text-body-sm font-medium">{duration.name}</p>
 
                         <TokenLabel>{duration.value}</TokenLabel>
                       </div>
@@ -543,9 +505,7 @@ export function DesignSystem() {
                           className="h-8 w-1/4 rounded-md bg-primary transition-transform ease-standard motion-reduce:transition-none"
                           style={{
                             transitionDuration: `var(${duration.token})`,
-                            transform: motionActive
-                              ? "translateX(300%)"
-                              : "translateX(0)",
+                            transform: motionActive ? "translateX(300%)" : "translateX(0)",
                           }}
                         />
                       </div>
@@ -589,10 +549,7 @@ export function DesignSystem() {
               <Preview title="Sizes">
                 <div className="flex flex-wrap items-end gap-6">
                   {buttonSizes.map((size) => (
-                    <div
-                      key={size}
-                      className="flex flex-col items-center gap-3"
-                    >
+                    <div key={size} className="flex flex-col items-center gap-3">
                       <Button size={size}>Get started</Button>
                       <TokenLabel>{size}</TokenLabel>
                     </div>
@@ -614,19 +571,11 @@ export function DesignSystem() {
                     <Download />
                   </Button>
 
-                  <Button
-                    variant="outline"
-                    size="icon"
-                    aria-label="Add document"
-                  >
+                  <Button variant="outline" size="icon" aria-label="Add document">
                     <Plus />
                   </Button>
 
-                  <Button
-                    variant="ghost"
-                    size="icon"
-                    aria-label="Remove document"
-                  >
+                  <Button variant="ghost" size="icon" aria-label="Remove document">
                     <Trash2 />
                   </Button>
                 </div>
@@ -761,11 +710,7 @@ export function DesignSystem() {
               <FeedbackPreview />
             </Section>
 
-            <Section
-              id="navigation"
-              title="Navigation"
-              description="Components for navigation."
-            >
+            <Section id="navigation" title="Navigation" description="Components for navigation.">
               <NavigationMenuPreview />
             </Section>
 

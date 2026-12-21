@@ -1,5 +1,5 @@
-import { DesignSystem } from "@/components/design-system/design-system";
 import { createFileRoute, notFound } from "@tanstack/react-router";
+import { DesignSystem } from "@/components/design-system/design-system";
 
 export const Route = createFileRoute("/design-system/")({
   head: () => ({
