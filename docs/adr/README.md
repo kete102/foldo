@@ -5,9 +5,10 @@ ADRs record significant architectural decisions, their context and trade-offs. U
 | ID | Decision | Status |
 |---|---|---|
 | 0001 | [Monorepo](0001-monorepo.md) | Accepted |
-| 0002 | [Next.js](0002-nextjs.md) | Accepted |
+| 0002 | [Next.js](0002-nextjs.md) | Superseded by 0005 |
 | 0003 | [Local-first processing](0003-local-first-processing.md) | Accepted |
 | 0004 | [Testing strategy](0004-testing-strategy.md) | Accepted |
+| 0005 | [TanStack Start](0005-tanstack-start.md) | Accepted |
 
 ## Template
 

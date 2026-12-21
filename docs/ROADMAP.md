@@ -5,7 +5,7 @@ Status reflects the project discussion, not an independent repository audit. No 
 ## Phase 1 — Foundation (in progress)
 
 - [x] Initialize monorepo
-- [x] Create Next.js application
+- [x] Migrate the web application to TanStack Start
 - [x] Configure TypeScript
 - [x] Configure Biome
 - [x] Configure Turborepo
@@ -13,7 +13,7 @@ Status reflects the project discussion, not an independent repository audit. No 
 - [x] Configure Playwright
 - [x] Configure GitHub Actions and branch protection (reported complete; verify latest workflow push and CI)
 - [ ] Complete technical documentation
-- [ ] Validate production build, Vercel deployment and domain
+- [ ] Deploy the Nitro production build to Railway and verify the domain
 
 ## Phase 2 — Design system
 

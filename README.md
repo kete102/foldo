@@ -13,7 +13,10 @@ Foldo is a privacy-first document productivity platform designed to make working
 
 ## Technology stack
 
-- Next.js
+- TanStack Start
+- TanStack Router
+- Vite
+- Nitro
 - React
 - TypeScript
 - pnpm

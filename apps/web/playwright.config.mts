@@ -36,7 +36,7 @@ export default defineConfig({
 	],
 
 	webServer: {
-		command: isCI ? "pnpm start --port 3001" : "pnpm dev --port 3001",
+		command: isCI ? "PORT=3001 pnpm start" : "pnpm dev --port 3001",
 		url: baseURL,
 		reuseExistingServer: !isCI,
 		timeout: 120_000,

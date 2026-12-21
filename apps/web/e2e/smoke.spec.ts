@@ -13,4 +13,12 @@ test.describe("Application smoke tests", () => {
 
 		await expect(page).toHaveTitle(/\S+/);
 	});
+
+	test("design system route is unavailable in production", async ({ page }) => {
+		test.skip(!process.env.CI, "The design system is available in development.");
+
+		const response = await page.goto("/design-system");
+
+		expect(response?.status()).toBe(404);
+	});
 });

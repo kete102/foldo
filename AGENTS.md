@@ -20,7 +20,7 @@ Foldo is a privacy-first document productivity platform built around local-first
 - Respect monorepo package boundaries.
 - Keep business logic independent from UI components.
 - Prefer feature-based organization.
-- Prefer Server Components in Next.js.
+- Prefer server-rendered routes in TanStack Start.
 - Use Client Components only when client-side functionality is required.
 - Keep document processing independent from the presentation layer.
 - Prefer local document processing whenever feasible.
