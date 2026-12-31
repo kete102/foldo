@@ -75,6 +75,7 @@ docs/       Project documentation
 - [Product vision](docs/PRODUCT.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Roadmap](docs/ROADMAP.md)
+- [Staging, releases and rollback](docs/RELEASES.md)
 - [Security](docs/SECURITY.md)
 - [Architecture Decision Records](docs/adr/README.md)
 - [Contributing](CONTRIBUTING.md)

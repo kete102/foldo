@@ -9,6 +9,7 @@ ADRs record significant architectural decisions, their context and trade-offs. U
 | 0003 | [Local-first processing](0003-local-first-processing.md) | Accepted |
 | 0004 | [Testing strategy](0004-testing-strategy.md) | Accepted |
 | 0005 | [TanStack Start](0005-tanstack-start.md) | Accepted |
+| 0006 | [Railway release policy](0006-railway-releases.md) | Accepted |
 
 ## Template
 
