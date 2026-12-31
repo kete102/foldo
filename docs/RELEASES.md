@@ -4,6 +4,13 @@ Merge a PR into `main` to deploy `web-app` to [staging](https://web-app-staging-
 PRs run checks only. Verify the staging deployment and test the app before tagging.
 The staging URL is public unless access controls are configured separately.
 
+## Search indexing
+
+The root robots tag defaults to `noindex, nofollow`. Only a build with
+`RAILWAY_ENVIRONMENT_NAME=production` and `VITE_ALLOW_INDEXING=true` opts in
+to indexing. Rebuild after changing the flag. Staging always opts out.
+This directive does not restrict access to the site.
+
 ## Release
 
 1. In GitHub Deployments, copy the full commit SHA from the successful staging

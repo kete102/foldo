@@ -2,6 +2,7 @@ import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-r
 
 import "../fonts/satoshi.css";
 import { Providers } from "@/components/providers";
+import { robotsDirective } from "@/lib/seo/robots";
 import iconURl from "./icon.svg";
 
 import "./global.css";
@@ -16,7 +17,13 @@ export const Route = createRootRoute({
         name: "description",
         content: "A privacy-first document productivity platform",
       },
-      { name: "robots", content: "noindex, nofollow" },
+      {
+        name: "robots",
+        content: robotsDirective(
+          import.meta.env.RAILWAY_ENVIRONMENT_NAME,
+          import.meta.env.VITE_ALLOW_INDEXING,
+        ),
+      },
     ],
     links: [{ rel: "icon", href: iconURl, type: "image/svg+xml" }],
   }),

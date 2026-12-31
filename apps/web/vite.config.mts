@@ -5,6 +5,11 @@ import { nitro } from "nitro/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
+	define: {
+		"import.meta.env.RAILWAY_ENVIRONMENT_NAME": JSON.stringify(
+			process.env.RAILWAY_ENVIRONMENT_NAME ?? "",
+		),
+	},
 	server: {
 		port: 3000,
 	},
