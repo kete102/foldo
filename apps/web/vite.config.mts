@@ -18,7 +18,7 @@ export default defineConfig({
 	},
 	plugins: [
 		tanstackStart(),
-		nitro(),
+		nitro({ serverDir: "./server" }),
 		// react's vite plugin must come after start's vite plugin
 		react(),
 		tailwindcss(),

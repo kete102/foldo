@@ -1,8 +1,14 @@
 # Staging, releases and rollback
 
-Merge a PR into `main` to deploy `web-app` to [staging](https://web-app-staging-a9b6c898.up.railway.app).
+Merge a PR into `main` to deploy `web-app` to [staging](https://staging.foldo.es).
 PRs run checks only. Verify the staging deployment and test the app before tagging.
-The staging URL is public unless access controls are configured separately.
+
+Sign in through Cloudflare Access. When `RAILWAY_ENVIRONMENT_NAME=staging`,
+Nitro requires a signed Access assertion for the staging application, including
+on the Railway hostname. After deployment, verify that the custom domain prompts
+for login, the authenticated page loads, and direct unauthenticated Railway
+requests return 401. If the Access application is recreated, update its public
+issuer and audience in `apps/web/src/lib/server/cloudflare-access.ts`.
 
 ## Search indexing
 
