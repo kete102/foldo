@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted
+Superseded by [ADR-0005](0005-tanstack-start.md)
 
 ## Context
 
@@ -10,7 +10,7 @@ Foldo needs indexable public tool pages alongside interactive browser-based docu
 
 ## Decision
 
-Use Next.js App Router with React and TypeScript. Prefer Server Components and static rendering for public content; use Client Components for interactive document workflows. Keep processing logic independent of the framework and load expensive browser dependencies on demand.
+This historical decision was superseded by [ADR-0005](0005-tanstack-start.md). It is retained to explain the earlier architecture choice.
 
 ## Consequences
 

@@ -1,0 +1,19 @@
+@font-face {
+  font-family: "Satoshi";
+  src: url("./Satoshi-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("./Satoshi-VariableItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  --font-satoshi: "Satoshi", Arial;
+}

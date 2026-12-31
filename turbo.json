@@ -2,9 +2,10 @@
 	"$schema": "https://turbo.build/schema.json",
 	"tasks": {
 		"build": {
+			"env": ["RAILWAY_ENVIRONMENT_NAME", "VITE_ALLOW_INDEXING"],
 			"dependsOn": ["^build"],
 			"inputs": ["$TURBO_DEFAULT$", ".env*"],
-			"outputs": [".next/**", "!.next/cache/**", "dist/**"]
+			"outputs": [".output/**", "dist/**"]
 		},
 		"dev": {
 			"cache": false,

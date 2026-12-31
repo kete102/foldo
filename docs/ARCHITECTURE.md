@@ -7,7 +7,7 @@ Foundation tooling has been configured according to the project discussion. Docu
 ## Repository
 
 ```text
-apps/web/                  Next.js application
+apps/web/                  TanStack Start application
 packages/typescript-config/ Shared TypeScript configuration
 packages/                  Future shared libraries
 services/                  Future backend services
@@ -18,7 +18,7 @@ pnpm manages workspaces; Turborepo orchestrates build, typecheck and test tasks.
 
 ## Web application
 
-Use Next.js App Router, React and strict TypeScript. Prefer Server Components for public content and Client Components for interactive tools. Tailwind CSS and shadcn/ui are proposed UI foundations. Organize features around document tools, keeping domain logic independent of React.
+Use TanStack Start, TanStack Router, React and strict TypeScript. Routes are file-based under `apps/web/src/routes`; use server rendering for public content and client components for interactive tools. Nitro provides the production Node server. Tailwind CSS and shadcn/ui are UI foundations. Organize features around document tools, keeping domain logic independent of React.
 
 Public Spanish tool routes should be short and stable, e.g. `/unir-pdf`. Use static rendering where feasible, meaningful metadata, canonical URLs, internal links, sitemap and robots directives. Keep essential content available without JavaScript.
 
@@ -40,7 +40,7 @@ Evaluate Python/FastAPI containerized services for operations unsuitable for bro
 
 ## Deployment
 
-Vercel is the proposed web host, with local development, PR previews and production from main. Production domain: foldo.es. Deployment and DNS verification remain pending. Backend hosting will be selected separately based on resource and isolation requirements.
+Railway is the target web host. The Vite build uses Nitro and starts from `.output/server/index.mjs`. Production domain: foldo.es. Deployment and DNS verification remain pending. Backend hosting will be selected separately based on resource and isolation requirements.
 
 ## Quality attributes
 
