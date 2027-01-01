@@ -18,6 +18,8 @@
 }
 
 .paper-stack img:nth-child(2) {
+  /* Keep the ticket behind the folded corner until it slides out. */
+  --initial-scale: 0.82;
   transform: translate(61%, 4%) rotate(16deg);
 }
 
@@ -27,7 +29,7 @@
 
 @keyframes unfold {
   from {
-    transform: translateY(4%) rotate(2deg);
+    transform: translateY(4%) rotate(2deg) scale(var(--initial-scale, 1));
   }
 }
 
