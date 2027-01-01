@@ -24,6 +24,8 @@ export type ToolDefinition = {
   slug: string;
   label: string;
   description: string;
+  example: string;
+  tip: string;
   category: ToolCategoryId;
   processing: ToolProcessing;
   access: ToolAccess;

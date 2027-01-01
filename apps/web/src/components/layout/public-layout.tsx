@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 
+import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 
 type PublicLayoutProps = {
@@ -27,7 +28,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
         {children}
       </main>
 
-      {/* Footer */}
+      <Footer />
     </>
   );
 }

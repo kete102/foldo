@@ -6,10 +6,10 @@ type NavigationItem = {
 export const mainNavigation = [
   {
     label: "Tools",
-    href: "/tools",
+    href: "/#tools",
   },
   {
-    label: "Pricing",
-    href: "/pricing",
+    label: "Plans",
+    href: "/#plans",
   },
 ] as const satisfies readonly NavigationItem[];

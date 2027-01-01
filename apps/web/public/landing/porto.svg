@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 284">
+  <path fill="#fff" d="M8 0H182L220 38V276Q220 284 212 284H8Q0 284 0 276V8Q0 0 8 0"/>
+  <path fill="#ffe4dc" d="M182 0V30Q182 38 190 38H220"/>
+  <text x="15" y="58" font-family="Georgia,serif" font-size="54" letter-spacing="-3" fill="#222">Porto</text>
+  <text x="18" y="78" font-family="sans-serif" font-size="9" letter-spacing="3">PORTUGAL</text>
+  <path fill="#ffd7bc" d="M14 94H206V270H14z"/>
+  <circle cx="151" cy="139" r="32" fill="#ff5a5f"/>
+  <path fill="#ff927d" d="M14 157L45 141L84 161L133 182L206 147V210H14"/>
+  <path fill="#9bc7c3" d="M14 199H206V270H14z"/>
+  <path fill="#27616b" d="M14 188L64 197L111 207L14 243M206 180L161 196L126 202L206 211"/>
+  <path fill="#fff8f5" d="M14 190V147L30 136L46 147V190M51 194V162H74V194M28 140V117H34V140"/>
+  <path fill="#c52d3a" d="M14 151V142L30 131L50 146H20ZM43 165L62 151L80 165Z"/>
+  <path stroke="#203b47" stroke-width="5" stroke-dasharray="8 6" d="M22 155V190M34 155V190M59 169V194"/>
+  <g stroke="#203b47" fill="none">
+    <path stroke-width="5" d="M77 164H206M87 204Q145 129 202 204"/>
+    <path stroke-width="2" d="M91 164V200M102 164V187M113 164V176M179 164V178M191 164V191M201 164V201"/>
+  </g>
+  <path stroke="#fff8f5" stroke-width="2" d="M68 240H120M34 254H91M160 214H194M147 251H186M104 218H127"/>
+  <path fill="#fff" d="M142 204V230H121Z"/>
+  <path fill="#c52d3a" d="M145 211V230H160Z"/>
+  <path fill="#203b47" d="M114 233H167L160 239H122Z"/>
+</svg>

@@ -1,14 +1,14 @@
 import { mainNavigation } from "@/config/navigation";
 
-function DesktopNavigation() {
+function MainNavigation() {
   return (
-    <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
+    <nav aria-label="Main navigation" className="flex items-center gap-6 sm:gap-10">
       {mainNavigation.map((item) => (
         <a
           key={item.href}
           href={item.href}
           className="
-            rounded-sm
+            rounded-sm py-3
             text-sm
             font-medium
             text-foreground
@@ -26,4 +26,4 @@ function DesktopNavigation() {
   );
 }
 
-export { DesktopNavigation };
+export { MainNavigation };

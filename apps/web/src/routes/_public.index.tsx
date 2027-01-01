@@ -1,22 +1,29 @@
-import { Button } from "@foldo/ui/components/button";
 import { createFileRoute } from "@tanstack/react-router";
+import { Hero } from "@/features/landing/hero";
+import { Plans } from "@/features/landing/plans";
+import { ToolPreview } from "@/features/landing/tool-preview";
 
 export const Route = createFileRoute("/_public/")({
+  head: () => ({
+    links: [{ rel: "canonical", href: "https://foldo.es/" }],
+    meta: [
+      { title: "Foldo — PDF tools for everyday documents" },
+      {
+        name: "description",
+        content:
+          "Preview Foldo’s upcoming tools for merging, splitting and converting PDFs, and explore our proposed Free and Pro plans.",
+      },
+    ],
+  }),
   component: HomePage,
 });
 
 function HomePage() {
   return (
-    <div className="mx-auto max-w-page px-6 py-16">
-      <h1 className="text-display">Hello, foldo.</h1>
-
-      <div className="mt-8 flex flex-wrap gap-4">
-        <Button>Primary</Button>
-        <Button variant="secondary">Secondary</Button>
-        <Button variant="outline">Outline</Button>
-        <Button variant="ghost">Ghost</Button>
-        <Button variant="destructive">Delete</Button>
-      </div>
-    </div>
+    <>
+      <Hero />
+      <ToolPreview />
+      <Plans />
+    </>
   );
 }
