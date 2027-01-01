@@ -3,7 +3,7 @@
 	--shadow-elevation-2: 0 4px 12px rgb(34 34 34 / 0.12);
 	--shadow-elevation-3: 0 12px 32px rgb(34 34 34 / 0.16);
 	--shadow-plan: 0 0 16px rgb(34 34 34 / 0.06), 0 12px 32px rgb(34 34 34 / 0.16);
-	--shadow-plan-hover: 0 0 22px rgb(34 34 34 / 0.13), 0 16px 40px rgb(34 34 34 / 0.23);
+	--shadow-plan-hover: 0 0 18px rgb(34 34 34 / 0.09), 0 14px 36px rgb(34 34 34 / 0.19);
 	--shadow-tile: 0 2px 4px rgb(34 34 34 / 0.12), 0 5px 14px rgb(34 34 34 / 0.1);
 	--shadow-tile-hover: 0 2px 5px rgb(34 34 34 / 0.14), 0 6px 16px rgb(34 34 34 / 0.13);
 	--shadow-action:

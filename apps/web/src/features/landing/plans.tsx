@@ -4,7 +4,7 @@ import { Container } from "@/components/layout/container";
 import { proposedPricing as prices } from "@/config/pricing";
 
 const planCard =
-  "relative overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-plan hover:bg-accent hover:shadow-plan-hover motion-safe:transition-[background-color,box-shadow] motion-safe:duration-(--duration-slow) motion-safe:ease-in-out sm:p-10";
+  "relative overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-plan hover:shadow-plan-hover motion-safe:transition-shadow motion-safe:duration-(--duration-slow) motion-safe:ease-in-out sm:p-10";
 
 const freeFeatures = [
   "No account needed for basic tools",
