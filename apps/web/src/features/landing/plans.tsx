@@ -3,6 +3,9 @@ import { useState } from "react";
 import { Container } from "@/components/layout/container";
 import { proposedPricing as prices } from "@/config/pricing";
 
+const planCard =
+  "relative overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-plan hover:bg-accent hover:shadow-plan-hover motion-safe:transition-[background-color,box-shadow] motion-safe:duration-(--duration-slow) motion-safe:ease-in-out sm:p-10";
+
 const freeFeatures = [
   "No account needed for basic tools",
   "Unlimited basic tasks on your device",
@@ -29,6 +32,41 @@ function Features({ items }: { items: string[] }) {
   );
 }
 
+type BillingToggleProps = {
+  annual: boolean;
+  onChange: (annual: boolean) => void;
+};
+
+function BillingToggle({ annual, onChange }: BillingToggleProps) {
+  return (
+    <fieldset className="mx-auto mt-7 w-fit rounded-full border border-border bg-background p-1 [@media(scripting:none)]:hidden">
+      <legend className="sr-only">Pro billing period</legend>
+      <div className="relative grid grid-cols-2">
+        <span
+          aria-hidden="true"
+          data-annual={annual}
+          className="pointer-events-none absolute inset-y-0 left-0 w-1/2 rounded-full bg-foreground data-[annual=true]:translate-x-full motion-safe:transition-transform motion-safe:duration-(--duration-slow) motion-safe:ease-emphasized"
+        />
+        {[false, true].map((yearly) => (
+          <label
+            key={yearly ? "yearly" : "monthly"}
+            className="relative cursor-pointer rounded-full px-5 py-2 text-sm font-medium has-checked:text-background has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ring motion-safe:transition-colors motion-safe:duration-(--duration-normal)"
+          >
+            <input
+              type="radio"
+              name="billing"
+              className="sr-only"
+              checked={annual === yearly}
+              onChange={() => onChange(yearly)}
+            />
+            {yearly ? "Yearly" : "Monthly"}
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
 export function Plans() {
   const [annual, setAnnual] = useState(false);
   return (
@@ -40,43 +78,26 @@ export function Plans() {
       <Container size="content">
         <div className="text-center">
           <h2 id="plans-title" className="text-4xl font-bold tracking-tight sm:text-5xl">
-            Plans for everyday paperwork
+            Simple plans. Your way.
           </h2>
-          <p className="mt-4 text-muted-foreground">{prices.disclaimer}</p>
-          <fieldset className="mt-7 inline-flex rounded-full border border-border bg-background p-1 [@media(scripting:none)]:hidden">
-            <legend className="sr-only">Pro billing period</legend>
-            {["Monthly", "Yearly"].map((label) => (
-              <label
-                key={label}
-                className="cursor-pointer rounded-full px-5 py-2 text-sm font-medium has-checked:bg-foreground has-checked:text-background has-focus-visible:outline-2 has-focus-visible:outline-ring"
-              >
-                <input
-                  type="radio"
-                  name="billing"
-                  className="sr-only"
-                  checked={annual === (label === "Yearly")}
-                  onChange={() => setAnnual(label === "Yearly")}
-                />
-                {label}
-              </label>
-            ))}
-          </fieldset>
+          <p className="mt-4 text-muted-foreground">Start for free. Upgrade when you need more.</p>
+          <BillingToggle annual={annual} onChange={setAnnual} />
         </div>
-        <div className="mt-9 grid divide-y divide-border overflow-hidden rounded-2xl border border-border bg-background shadow-sm md:grid-cols-2 md:divide-x md:divide-y-0">
-          <article className="p-6 sm:p-10">
+        <div className="mt-9 grid gap-6 md:grid-cols-2 md:gap-8">
+          <article className={planCard}>
             <h3 className="text-2xl font-bold">Free</h3>
-            <p className="mt-2">For the occasional form or receipt.</p>
+            <p className="mt-2">For everyday essentials.</p>
             <p className="mt-8 text-5xl font-bold tracking-tight">€0</p>
             <p className="mt-2 text-sm text-muted-foreground">No subscription required</p>
             <Features items={freeFeatures} />
           </article>
-          <article className="relative p-6 sm:p-10">
+          <article className={planCard}>
             <span
               aria-hidden="true"
               className="absolute top-0 right-0 rounded-bl-lg border-24 border-coral-200 border-t-coral-500 border-r-coral-500"
             />
             <h3 className="text-2xl font-bold">Pro</h3>
-            <p className="mt-2">For larger files and recurring work.</p>
+            <p className="mt-2">For people who work with documents every day.</p>
             <div aria-live="polite" aria-atomic="true">
               <p className="mt-8">
                 <strong className="text-5xl tracking-tight">
@@ -94,12 +115,20 @@ export function Plans() {
             <Features items={proFeatures} />
           </article>
         </div>
-        <div className="mt-8 text-center">
+        <p className="mt-5 text-center text-sm text-muted-foreground">{prices.disclaimer}</p>
+        <div className="mt-5 text-center">
           <a
             href="/pricing"
-            className="inline-flex items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline"
+            className="group inline-flex items-center gap-2 font-semibold text-primary"
           >
-            Compare all features <ArrowRight size={18} aria-hidden="true" />
+            <span className="relative after:absolute after:inset-x-0 after:-bottom-0.5 after:h-px after:origin-left after:scale-x-0 after:bg-current group-hover:after:scale-x-100 group-focus-visible:after:scale-x-100 motion-safe:after:transition-transform motion-safe:after:duration-(--duration-slow) motion-safe:after:ease-in-out">
+              Find the right plan for you
+            </span>
+            <ArrowRight
+              size={18}
+              aria-hidden="true"
+              className="motion-safe:transition-transform motion-safe:duration-(--duration-slow) motion-safe:ease-in-out motion-safe:group-hover:translate-x-1 motion-safe:group-focus-visible:translate-x-1"
+            />
           </a>
         </div>
       </Container>

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/_public/")({
       {
         name: "description",
         content:
-          "Preview Foldo’s upcoming tools for merging, splitting and converting PDFs, and explore our proposed Free and Pro plans.",
+          "Explore Foldo’s tools for merging, splitting and converting PDFs, and compare the Free and Pro plans.",
       },
     ],
   }),

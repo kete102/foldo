@@ -11,6 +11,13 @@ test("the three illustrations respect reduced motion", async ({ page }) => {
 	}
 });
 
+test("visitors can open the plan comparison by keyboard", async ({ page }) => {
+	await page.goto("/#plans");
+	await page.getByRole("link", { name: "Find the right plan for you" }).press("Enter");
+	await expect(page).toHaveURL(/\/pricing$/);
+	await expect(page.getByRole("table")).toBeVisible();
+});
+
 test("yearly pricing shows the total and the equivalent monthly rate", async ({ page }) => {
 	await page.goto("/#plans");
 	await page.getByText("Yearly", { exact: true }).click();
@@ -18,7 +25,10 @@ test("yearly pricing shows the total and the equivalent monthly rate", async ({ 
 	await expect(page.getByText(/€39.99 billed yearly/)).toBeVisible();
 	await page.getByText("Monthly", { exact: true }).click();
 	await expect(page.getByText("€4.99")).toBeVisible();
-	await page.getByRole("link", { name: "Compare all features" }).click();
+	await page.getByRole("radio", { name: "Monthly" }).press("ArrowRight");
+	await expect(page.getByRole("radio", { name: "Yearly" })).toBeChecked();
+	await expect(page.getByText("€3.33")).toBeVisible();
+	await page.getByRole("link", { name: "Find the right plan for you" }).click();
 	await expect(page.getByRole("table")).toContainText("500 MB");
 });
 
@@ -49,12 +59,12 @@ test("mobile visitors can reach tools and plans without JavaScript", async ({ br
 	});
 	await page.goto("/");
 	expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
-	await page.getByRole("link", { name: "Explore PDF tools" }).click();
+	await page.getByRole("link", { name: "Explore plans" }).click();
+	await expect(page.getByRole("heading", { name: "Simple plans. Your way." })).toBeInViewport();
+	await page.getByRole("link", { name: "Browse tools" }).click();
 	await expect(page.getByRole("heading", { name: "Merge PDF" })).toBeInViewport();
 	await page.getByRole("link", { name: "Plans", exact: true }).click();
-	await expect(
-		page.getByRole("heading", { name: "Plans for everyday paperwork" }),
-	).toBeInViewport();
+	await expect(page.getByRole("heading", { name: "Simple plans. Your way." })).toBeInViewport();
 	await page.getByRole("contentinfo").getByRole("link", { name: "Merge PDF" }).click();
 	await expect(page.getByRole("heading", { name: "Merge PDF" })).toBeVisible();
 	await page.close();
